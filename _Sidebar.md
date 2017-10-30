@@ -1,0 +1,38 @@
+- 开智官网：http://openmindclub.com/
+- **[开智在招职位](InfoJob)**`持续更新`
+- 开智学堂学员参与指南
+	- [安装使用开智学堂 App ](HbApp)
+	- 提交&互评作业/笔记
+		- [视频版](HbAssignmentHandup)
+		- [图文版](HbAssignmentHandUpAndReview)
+	- [配置 GitHub 消息提醒](HbGitHubNotifyStu)
+	- [配置 GitBook ](HbGitBookSetting)
+- 线下活动指引
+	- [发起学员互助活动](HbOMeeupOrganizer)
+	- [活动摄影操作指南](HbPhotoChecklist)
+	- [报道写作手册-志愿者](https://github.com/OpenMindClub/Share/wiki/HbActivityReport4Volunteer)
+	- [各地活动空间清单](IdxOfflineSpace)`欢迎一起增补`
+- 开智学堂课程资料
+	- 认知写作学
+		- [预习建议](SuggestionWriterCoursePreview)
+		- 	[预约表](http://form.mikecrm.com/oPflvJ)
+	- Python 基础班
+		- [预习建议](SuggestionPy101Preview)
+		- [预约表](http://openmind.mikecrm.com/9CwckQ3)
+		- [往期优秀实践](IdxGoodPracticePyCourse)
+	- 深度学习基础班
+		- [预习建议](SuggestionDeepLearning101Preview)
+		- [预约表](http://openmind.mikecrm.com/7H2vih)
+	- [像黑客一样创作预约表](http://openmind.mikecrm.com/sVE4SL)
+- 协作指南
+	- [协作新人基础技能清单](IdxCooperateBasicSkill)
+	+ [文章编辑检查清单](HbEditorChecklist)
+	- [缩写规约](HbShortRule)
+	- [文档撰写指南](HbDoc)
+	- [GitHub 协作注意事项](http://ishanshan.top/community/HbGitHubCooperate.html)
+	- [中文文案排版指北](https://github.com/mzlogin/chinese-copywriting-guidelines/blob/Simplified/README.md)
+- [2016 开智大会指南](HbOMCon2016)
+
+
+[![hacker](http://www.catb.org/hacker-emblem/hacker.png)](http://www.catb.org/hacker-emblem/)
+

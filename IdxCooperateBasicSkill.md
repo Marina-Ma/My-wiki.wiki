@@ -1,0 +1,127 @@
+
+
+# 开智协作基础技能清单
+
+开智工作节奏很快，且基于 GitHub 协作，上手可能有些门槛，但跨过后效率就蹭蹭上涨啦。特整理一些协作基础技能及常用服务供你参考：
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+
+  - [协作基础技能](#%E5%8D%8F%E4%BD%9C%E5%9F%BA%E7%A1%80%E6%8A%80%E8%83%BD)
+  - [常用服务](#%E5%B8%B8%E7%94%A8%E6%9C%8D%E5%8A%A1)
+    - [必备服务](#%E5%BF%85%E5%A4%87%E6%9C%8D%E5%8A%A1)
+    - [常用小工具](#%E5%B8%B8%E7%94%A8%E5%B0%8F%E5%B7%A5%E5%85%B7)
+    - [高阶效率工具](#%E9%AB%98%E9%98%B6%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## 协作基础技能
+
+以下为开智协作基础技能，开始协作前的这段时间，希望你能尽快自学上手：
+
+1. Markdown 写作（**必须掌握**）
+	- 用 MarkDown 写作的好处见 [Markdown写作浅谈](http://mp.weixin.qq.com/s/HsPZLl60vjbEKEbT2HHH7A)
+	- MarkDown 语法指南见 [Mastering Markdown · GitHub Guides](https://guides.github.com/features/mastering-markdown/)
+	- MarkDown 编辑器推荐使用 [Atom](https://atom.io/) / [MWeb](http://zh.mweb.im/) / [TextMate](http://macromates.com/) (MarkDown 编辑器有很多，建议优先使用前两个，或其它支持 GitHub 渲染样式且你用得顺手的)
+- [GitHub](https://github.com/) 常规使用（非技术同事**会网页版和客户端常用操作即可**， Git 命令非必需）
+	- [通过客户端提交 MarkDown 文件到云端](https://github.com/OpenMindClub/Share/wiki/HbAssignmentHandup)
+	- 查看文件修订记录
+	- [使用 Issues 进行讨论](https://guides.github.com/features/issues/)
+	- [配置自己喜欢的 GitHub 消息提醒方式](https://github.com/OpenMindClub/Share/wiki/HbGitHubNotifyStu)
+	- 避免[业余协作姿势](http://ishanshan.top/community/HbGitHubCooperate.html)
+- Mac 的基础使用，可参看
+	- [如何提高创作型任务的效率？（Mac版） - 阳志平的网志](http://www.yangzhiping.com/psy/mac.html)
+	- [Mac入门笔记（1）：开机ABC - 阳志平的网志](http://www.yangzhiping.com/tech/mac1.html)
+	- [Mac效率手册 - 阳志平的网志](http://www.yangzhiping.com/tech/mac.html)
+- 科学上网（**必备技能**），科学上网方式有很多，你先检索一下？建议优先选择付费的服务
+- [ Get More Out Of Google ](http://www.hackcollege.com/blog/2011/11/23/infographic-get-more-out-of-google.html)，阅读英文困难，可查看[中文版](http://openmindclub.qiniudn.com/share/TipsGoogleSearch.jpg)
+- 用 [WOOP Goal-setting](https://characterlab.org/goal-setting#) 增强自己的行动力
+- [GitBook](http://help.gitbook.com/) 基础使用（非必须掌握）
+	- GitHub 仓库内容发布为 GitBook 形式
+	- 给 GitBook 添加评论插件
+	- 将 GitBook 内容导出为 PDF 文档
+
+
+## 常用服务
+
+以下是助你高效工作的一些服务，开始协作前越早玩转，正式协作后认知负荷越小。
+
+所列服务大多有很多供应商，所提具体服务不免带个人喜好，仅作参考。你选择解决自己问题的就好。
+
+特别提醒：请尊重知识产权，支持正版。 #少吃两顿大餐就能买下大部分了啊喂！
+
+### 必备服务
+
+- MarkDown 本地编辑器：[Atom](https://atom.io/) / [MWeb](http://zh.mweb.im/) / [TextMate](http://macromates.com/)
+- 快速复制网页标题及链接：
+	- [copy-as-markdown: Copying Link, Image and Tab(s) as Markdown Much Easier.](https://github.com/chitsaou/copy-as-markdown)
+	- [TabCopy: A browser extension for quickly copying tabs to the clipboard.](https://github.com/hansifer/TabCopy)
+- 图床：[七牛云](https://www.qiniu.com/) / [图床神器 iPic | Toolinbox](https://toolinbox.net/iPic/)
+- 全网页截图：[Awesome screenshot](https://www.awesomescreenshot.com/)
+- Text Expansion App for Mac：[aText - Typing accelerator - Text macro utility for Mac.](https://www.trankynam.com/atext/)
+- 管理窗口：
+  - [Spectacle](https://www.spectacleapp.com/)
+  - [Moom - help you spend less time moving and zooming windows](https://manytricks.com/moom/)
+- 邮箱客户端：[YoMail 邮箱客户端_收发最快速的邮箱客户端](http://www.yomail.com/)
+- 语音转写：[讯飞听见 – 高效,准确的语音转写服务平台](http://www.iflyrec.com/)
+- 减缓眼疲劳：[f.lux: software to make your life better](https://justgetflux.com/)
+- 免费高清图片网站，使用图片注意不要侵犯别人的知识产权
+  - [Free stock photos · Pexels](https://www.pexels.com/)
+  - [Free Stock Photos · Search 40+ sites with LibreStock](http://librestock.com/)
+  - [免费图片 - Pixabay](https://pixabay.com/)
+  - [Life Of Pix - Free Stock Photos & Images - Photography](http://www.lifeofpix.com/)
+  - [超过 389599 张免费照片和图片 - FreeImages.com](http://cn.freeimages.com/)
+  - [10 Excellent Sources for CCO-Licensed and Free Public Domain Images](https://itxdesign.com/10-excellent-sources-for-cco-licensed-and-free-public-domain-images/)
+- 在桌面录制 gif ：[Cockos Incorporated | LICEcap](http://www.cockos.com/licecap/)
+
+
+### 常用小工具
+
+- WorkFlowy ：[WorkFlowy - organize your brain](https://chrome.google.com/webstore/detail/workflowy/koegeopamaoljbmhnfjbclbocehhgmkm?utm_source=chrome-ntp-icon)
+- GitHub 客户端：
+  - [GitHub Desktop - Simple collaboration from your desktop](https://desktop.github.com/)
+  - 你也可以用 [SourceTree | Free Git and Hg Client for Mac and Windows](https://www.sourcetreeapp.com/)
+- 在网页上便捷查看 GitHub repo ：[buunguyen/octotree: Code tree for GitHub](https://github.com/buunguyen/octotree)
+- RSS 阅读器 [Reeder 3 for Mac](http://reederapp.com/mac/)
+- 离线查看技术文档：[Dash for macOS - API Documentation Browser, Snippet Manager - Kapeli](https://kapeli.com/dash)
+- MarkDown 周边
+	- 渲染网页输入框的内容为 MarkDown 样式：[Markdown Here](http://markdown-here.com/)
+	- 把 CSS 样式的文本转化为 MarkDown 格式：[Typora — a minimal markdown reading & writing app](https://typora.io/)
+	- 以幻灯的形式播放 MarkDown 文档： [Marp - Markdown Presentation Writer](https://yhatt.github.io/marp/)
+	- 给 MarkDown 文档生成目录：[thlorenz/doctoc: Generates table of contents for markdown files inside local git repository. Links are compatible with anchors generated by github or other sites.](https://github.com/thlorenz/doctoc)
+	- 把表格转化为 MarkDown 格式：[CSV to Markdown Table Generator — Donat Studios](https://donatstudios.com/CsvToMarkdownTable)
+- 约会议时间：[Easy scheduling | Doodle](http://doodle.com/)，或者直接在微信小程序里搜腾讯投票
+- 浏览器快捷键插件：
+	- chrome：[Vimium - Chrome Web Store](https://chrome.google.com/webstore/detail/vimium/dbepggeogbaibhgnhhndojpepiihcmeb?hl=en-US)
+	- Firefox ：[VimFx :: Add-ons for Firefox](https://addons.mozilla.org/en-US/firefox/addon/vimfx/)
+- 即时投票并呈现投票结果：[Straw Poll - Instant, Real-Time Polls](http://www.strawpoll.me/)
+- 取色器
+  - [RGBA Generator](http://www.cssportal.com/css3-rgba-generator/)
+  - [RGB颜色对照表](http://tool.oschina.net/commons?type=3)
+  - [RGB颜色查询对照表_颜色代码表_颜色的英文名称大全](http://rgb.phpddt.com/)
+- 词云
+  - [器·在线文字云生成工具-Data Visualization](http://datavisual.lofter.com/post/40cf3a_2b31e94)
+  - [关键词效果图片生成器？ - 知乎](https://www.zhihu.com/question/21128950)
+- 做简单海报：[在线设计工具,简单,快速,轻松完成在线设计,2016最好的在线设计网站-创客贴](https://www.chuangkit.com/dc.html)
+
+### 高阶效率工具
+
+- [Dropzone 3-Dropzone is a productivity app for the Mac that makes it faster and easier to move and copy files, launch applications, upload to many different services, and more](https://aptonic.com/)（搭配 [适用于 Dropzone 3的七牛上传工具 | Kyleduo's blog!](https://blog.kyleduo.com/2017/02/27/qiniu-upload-for-dropzone/) ，上传图片贼爽）
+- [Alfred - Productivity App for Mac OS X](https://www.alfredapp.com/)，常用 [Alfred Workflows - Extend Alfred and Boost Your Productivity](https://www.alfredapp.com/workflows/)
+- [IFTTT - Learn how IFTTT works](https://ifttt.com/)
+
+## CHANGELOG
+
+- 170819 闪闪增补 Typora, octotree & Dash
+- 170813 闪闪增补七牛上传工具、Alfred Workflows
+- 170705 闪闪增补浏览器快捷键插件、修订 MarkDown 编辑器选择建议
+- 170319 闪闪增补常用小工具 Reeder、DOCTOC 和 Marp
+- 170126 闪闪增补目录
+- 170112 闪闪替换、增补一些软件
+- 161124 珊珊增补图片
+- 161120 闪闪增补常用服务版块
+- 161023 闪闪创建
+
+
