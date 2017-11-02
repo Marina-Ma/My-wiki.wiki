@@ -1,11 +1,13 @@
 - 协作指南
 	- [协作新人基础技能清单](IdxCooperateBasicSkill)
-	+ [文章编辑检查清单](HbEditorChecklist)
+	- [团队文档命名指南](https://github.com/ishanshan/ishanshan.github.io/blob/master/_posts/Community/2016-02-10-HbDocName.md)
 	- [缩写规约](HbShortRule)
-	- [文档撰写指南](HbDoc)
 	- [GitHub 协作注意事项](http://ishanshan.top/community/HbGitHubCooperate.html)
+- 写作	
+	- [文档撰写指南](HbDoc)
 	- [中文文案排版指北](https://github.com/mzlogin/chinese-copywriting-guidelines/blob/Simplified/README.md)
-- [2016 开智大会指南](HbOMCon2016)
+	+ [文章编辑检查清单](HbEditorChecklist)
+- [2016 开智大会指南](HbOMCon)2016)
 - 线下活动指引
 	- [发起学员互助活动](HbOMeeupOrganizer)
 	- [活动摄影操作指南](HbPhotoChecklist)
